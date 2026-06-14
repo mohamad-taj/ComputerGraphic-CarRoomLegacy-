@@ -1,0 +1,7 @@
+﻿  CarRoomLegacy-1.cpp
+C:\Users\Dana\Desktop\coumputer Gra\CarRoomLegacy-1\CarRoomLegacy-1\CarRoomLegacy-1.cpp(1709,28): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\Dana\Desktop\coumputer Gra\CarRoomLegacy-1\CarRoomLegacy-1\CarRoomLegacy-1.cpp(1883,28): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  LINK : C:\Users\Dana\Desktop\coumputer Gra\CarRoomLegacy-1\Debug\CarRoomLegacy-1.exe not found or not built by the last incremental link; performing full link
+  CarRoomLegacy-1.vcxproj -> C:\Users\Dana\Desktop\coumputer Gra\CarRoomLegacy-1\Debug\CarRoomLegacy-1.exe
+  'pwsh.exe' is not recognized as an internal or external command,
+  operable program or batch file.
